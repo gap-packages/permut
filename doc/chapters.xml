@@ -862,7 +862,7 @@ Group([ (1,2)(3,4) ])
 <Attr Name="OneSubnormalNonConjugatePermutableSubgroup" Arg="G" Comm="finds a subnormal subgroup not permuting with all its conjugates" />
 <Description>
 This function finds a subnormal subgroup <M>H</M> which does not permute
-with all its conjugates, if such a subgroup exist; otherwise, it
+with all its conjugates, if such a subgroup exists; otherwise, it
 returns <K>fail</K>.
 <P/>
 
@@ -1143,12 +1143,12 @@ true
 In the study of permutability, the usage of local characterisations
 has become a useful tool to describe the classes of T-groups,
 PT-groups, and PST-groups. In this chapter we present some local
-characterisations of these classes and some functions which allow to
+characterisations of these classes and some functions which allow one to
 check whether or not a group given in &GAP; satisfies these
 conditions.
 <P/>
 
-A <E>local</E> description of group-theoretical property consists of
+A <E>local</E> description of a group-theoretical property consists of
 expressing it as the conjunction of some properties depending on a prime
 <M>p</M>, usually related to the behaviour of <M>p</M>-elements, <M>p</M>-subgroups,
 or <M>p</M>-chief factors,  for all primes <M>p</M>.
@@ -1207,10 +1207,10 @@ false
 <Section Label="local-T-groups"><Heading>Local functions for T-groups, PT-groups, and PST-groups</Heading>
 
 
-The following functions correspond to local description of the
+The following functions correspond to local descriptions of the
 classes of soluble T-groups, PT-groups, and PST-groups. Most of the
 known useful local characterisations of these classes of groups can be
-seen to be equivalent to one of them, either in the universe or all
+seen to be equivalent to one of them, either in the universe of all
 finite groups or in the universe of all finite <M>p</M>-soluble
 groups. By a local characterisation of a group-theoretical property
 <Alt Only="LaTeX"><M>{\cal
@@ -1492,7 +1492,7 @@ quotient are contained in a unique maximal chain, no subgroup appears
 twice in this algorithm.
 <P/>
 
-The algorithm also takes into account the fact that a Iwasawa group of
+The algorithm also takes into account the fact that an Iwasawa group of
 exponent&nbsp;<M>4</M> must be abelian or a direct product of a quaternion group
 of order&nbsp;<M>8</M> and an elementary abelian <M>2</M>-group.
 <P/>
@@ -1588,7 +1588,7 @@ used here checks only that <M>A</M> permutes with all cyclic subgroups of
 <M>B</M> and that <M>B</M> permutes with all cyclic subgroups of <M>A</M>.
 <P/>
 
-The method with two arguments assume that <M>A</M> and <M>B</M> have a common
+The method with two arguments assumes that <M>A</M> and <M>B</M> have a common
 supergroup.
 </Description>
 </ManSection>
@@ -1825,7 +1825,7 @@ This property is <K>true</K> if <A>G</A> is an SC-group, and <K>false</K>
 otherwise. A group <A>G</A> is an SC-group if all its chief factors are
 simple. Note that a soluble group <A>G</A> is an SC-group if and only if
 <A>G</A> is supersoluble. The method used to check this property uses the
-chief series if its is available or the group is not soluble.
+chief series if it is available or the group is not soluble.
 <P/>
 
 Since the methods for insoluble groups might on the computation
